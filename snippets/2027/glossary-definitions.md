@@ -1,6 +1,6 @@
 <!-- Terminology hover definitions -->
 [CCN-P]: # "CCN Proceedings - the peer-reviewed publication track with DOI assignment"
-[TPC]: # "Technical Programme Committee - the organizing committee overseeing the review process"
+[TPC]: # "Technical Programme Committee - oversaw the review process up to and including CCN 2026; now split into the Proceedings Committee and the Extended Abstracts Committee"
 [desk-rejected]: # "Rejected before peer review due to formatting issues, policy violations, or being out of scope"
 [desk rejection]: # "Rejection before peer review due to formatting issues, policy violations, or being out of scope"
 [desk-rejection]: # "Rejection before peer review due to formatting issues, policy violations, or being out of scope"
