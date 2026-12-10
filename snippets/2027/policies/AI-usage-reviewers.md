@@ -1,5 +1,5 @@
 All reviews must follow the
-[CCN 2027 Generative AI Policy](../Generative%20AI%20policy.md#policy-for-reviewers).
+[CCN 2027 Generative AI Policy](https://cogcompneuro.github.io/docs/2027/Generative%20AI%20policy/#policy-for-reviewers).
 In short:
 
 - Reviews must be written by you and reflect your own scientific judgment. Do not use AI

@@ -10,10 +10,10 @@ repos:
         # TODO: Remove Contributed Talks exclusion when Zensical transitions from
         # Python-Markdown to CommonMark (2-space list nesting will work then).
         # See https://github.com/zensical/zensical/issues/453
-        exclude: ^(snippets/|docs/2026/Proceedings/Submission guidelines\.md|docs/2026/Contributed Talks/)
+        exclude: ^(snippets/|docs/202[67]/Proceedings/Submission guidelines\.md|docs/202[67]/Contributed Talks/)
 
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: v0.1.67
+    rev: v0.4.1
     hooks:
       - id: rumdl
         args:

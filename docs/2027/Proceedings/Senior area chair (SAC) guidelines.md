@@ -1,5 +1,6 @@
 # Senior Area Chair Guidelines
 
+{% set committee = "Proceedings Committee" %}
 {% include "2027/glossary-definitions.md" %}
 
 Thank you for serving as a Senior Area Chair (SAC) for the second CCN Proceedings track!
@@ -11,7 +12,8 @@ Thank you for serving as a Senior Area Chair (SAC) for the second CCN Proceeding
 As a Senior Area Chair (SAC), you will oversee several Area Chairs (ACs) and ensure the
 review process is fair, thorough, and timely.
 SACs serve as the first point of contact for ACs needing assistance or guidance, help
-calibrate decisions across different ACs, and liaise with the TPC for final decisions.
+calibrate decisions across different ACs, and liaise with the Proceedings Committee for
+final decisions.
 
 ## OpenReview Console
 
@@ -44,7 +46,7 @@ the relevant submission, and press "Message".
 | Response |  | {{ proceedings_author_response_period_2027 }} |
 | Discussion |  | {{ proceedings_discussion_period_2027 }} |
 | <span class="deadline">[Meta-Review](#meta-review)</span> | <span class="deadline">SACs provide feedback to ACs writing meta-reviews.</span> | <span class="deadline">{{ proceedings_meta_review_period_2027 }}</span> |
-| <span class="deadline">[Decision](#decision)</span> | <span class="deadline">SACs finalize decisions with TPC.</span> | <span class="deadline">{{ proceedings_final_decisions_period_2027 }}</span> |
+| <span class="deadline">[Decision](#decision)</span> | <span class="deadline">SACs finalize decisions with the Proceedings Committee.</span> | <span class="deadline">{{ proceedings_final_decisions_period_2027 }}</span> |
 
 ### Meta-Review
 
@@ -73,8 +75,9 @@ you see a broader set of papers than any individual AC.
 
 {{ proceedings_final_decisions_period_2027 }}
 
-Review the decisions recommended by your ACs and work with [the TPC](#contact-info) to
-finalize them. The TPC may optionally schedule a meeting with SACs to calibrate final
+Review the decisions recommended by your ACs and work with
+[the Proceedings Committee](#contact-info) to finalize them.
+The Proceedings Committee may optionally schedule a meeting with SACs to calibrate final
 decisions. We would appreciate your input on borderline papers and cases where the AC's
 recommendation diverges from the reviewers'.
 Ensure meta-reviews are updated to accurately reflect the final decision.
@@ -96,7 +99,7 @@ Decisions will be released to authors on {{ proceedings_decisions_2027 }}.
 {% include "2027/policies/conflict-of-interest.md" %}
 
 If you notice a conflict of interest with a submission that is assigned to one of your
-ACs, [contact the TPC](#contact-info) right away.
+ACs, [contact the Proceedings Committee](#contact-info) right away.
 
 {% include "2027/reviewers/common-policies.md" %}
 

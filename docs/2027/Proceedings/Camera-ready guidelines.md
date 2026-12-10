@@ -1,5 +1,6 @@
 # Camera-ready guidelines
 
+{% set committee = "Proceedings Committee" %}
 {% include "2027/glossary-definitions.md" %}
 
 Congratulations on the acceptance of your paper in the Proceedings of CCN 2027! This
@@ -24,8 +25,8 @@ When preparing your camera-ready PDF copy, please ensure the following.
 
 ##### Fix formatting deviations
 
-Fix any formatting deviations, especially if the TPC has notified you of such a
-deviation during the submission or review process.
+Fix any formatting deviations, especially if the Proceedings Committee has notified you
+of such a deviation during the submission or review process.
 Your PDF should use one of the official CCN 2027 templates and appear exactly like the
 PDF examples compiled from those templates, to ensure visual conformity among all
 Proceedings papers.
@@ -85,7 +86,8 @@ Earth (AoE). The camera-ready copy is the final version of your Proceedings pape
 must adhere to the requirements described above.
 If you need to make a revision past this deadline, you will need to withdraw your
 Proceedings paper from CCN 2027 and resubmit to CCN 2028. Proceedings papers not
-adhering to the above requirements will be withdrawn by the TPC after the deadline.
+adhering to the above requirements will be withdrawn by the Proceedings Committee after
+the deadline.
 
 Proceedings papers and their reviews, meta-reviews, and discussions will be made public
 on OpenReview after the camera-ready deadline.
@@ -105,6 +107,6 @@ poster at CCN 2027.
 {% include "2027/policies/presenter-policy.md" %}
 
 If you must change the Presenter of your submission, please
-[contact the TPC](#contact-info) as soon as possible.
+[contact the Proceedings Committee](#contact-info) as soon as possible.
 
 {% include "2027/contact-info.md" %}

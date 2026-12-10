@@ -1,5 +1,6 @@
 # Reviewer Guidelines
 
+{% set committee = "Extended Abstracts Committee" %}
 {% include "2027/glossary-definitions.md" %}
 
 Thank you once again for agreeing to review for CCN!
@@ -13,8 +14,8 @@ giving the feedback to others' work that is vital to the scientific process.
 Each submission to the CCN 2027 Extended Abstracts will receive at least 3 high-quality
 reviews from Reviewers like yourself.
 After the review period concludes, there will be no discussion period; instead, the
-reviews will be forwarded to the CCN 2027 TPC to make talk selections.
-Your communications with the Technical Programme Committee (TPC) will take place via
+reviews will be forwarded to the CCN 2027 Programme Committee to make talk selections.
+Your communications with the Extended Abstracts Committee will take place via
 OpenReview.
 
 ## OpenReview Console
@@ -71,7 +72,7 @@ their evaluations.
 #### Things to flag
 
 If you note any of the following in your submissions, please
-[flag them with the TPC](#contact-info).
+[flag them with the Extended Abstracts Committee](#contact-info).
 
 {% include "2027/reviewers/things-to-flag-ea.md" %}
 
@@ -83,7 +84,7 @@ If you note any of the following in your submissions, please
 
 {% include "2027/policies/blinding.md" %}
 
-Only the TPC knows your identity as a reviewer.
+Only the Extended Abstracts Committee knows your identity as a reviewer.
 
 ### Interdisciplinarity
 

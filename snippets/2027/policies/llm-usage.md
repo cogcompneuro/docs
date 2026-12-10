@@ -1,5 +1,5 @@
 All submissions must follow the
-[CCN 2027 Generative AI Policy](../Generative%20AI%20policy.md#policy-for-authors).
+[CCN 2027 Generative AI Policy](https://cogcompneuro.github.io/docs/2027/Generative%20AI%20policy/#policy-for-authors).
 In short:
 
 - GenAI tools may support the research process (e.g., literature search, feedback,

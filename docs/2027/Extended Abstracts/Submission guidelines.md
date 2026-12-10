@@ -1,5 +1,6 @@
 # Submission guidelines
 
+{% set committee = "Extended Abstracts Committee" %}
 {% include "2027/glossary-definitions.md" %}
 
 ## Submission process

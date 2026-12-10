@@ -1,6 +1,6 @@
 ### I can no longer attend CCN 2027. Can my co-author present my poster?
 
-Please [reach out to the TPC](#contact-info) to request to change the "Presenter" to
+Please [reach out to the {{ committee }}](#contact-info) to request to change the "Presenter" to
 your co-author on your submission.
 Presenters are identified via submission metadata on OpenReview.
 
