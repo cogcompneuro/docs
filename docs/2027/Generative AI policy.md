@@ -4,7 +4,7 @@ This policy applies to both the **Proceedings** and **Extended Abstracts** track
 2027, as well as the submissions to the Programme Committee (e.g., Generative
 Adversarial Collaborations, Keynote & Tutorials).
 
-{% include "2027/policies/ai-policy-key-points.md" %}
+{% include "2027/policies/AI-policy-key-points.md" %}
 
 ## Policy for Authors
 
@@ -188,6 +188,12 @@ service providers and favor efficient tools and workflows.
 CCN encourages the research community to balance the potential benefits of generative AI
 with its environmental costs, consistent with broader principles of responsible and
 sustainable scientific research.
+
+* * *
+
+*Authored by Clementine Domine, Jenelle Feather, Marta Kryven, Nina Kudryashova, Richard
+Lange, Benjamin Peters, Harrison Ritz, Steven Scholte, and Debbie Yee (listed
+alphabetically by last name in no particular order).*
 
 [^1]: Ho, Sy-Tuyen, et al.
     "When AI Reviews Train AI Reviewers: Scientific-Judgment Collapse and Mitigation."

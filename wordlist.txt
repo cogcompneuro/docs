@@ -13,6 +13,7 @@ DEI
 DOI
 DOIs
 Deanonymize
+Domine
 EAs
 GAC
 GACs
@@ -20,8 +21,12 @@ GenAI
 IR
 IRs
 Interdisciplinarity
+Jenelle
+Kryven
+Kudryashova
 LLMs
 LaTeX
+Lange
 Mehrer
 Metareview
 NeurIPS
