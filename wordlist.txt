@@ -14,6 +14,9 @@ DOI
 DOIs
 Deanonymize
 EAs
+GAC
+GACs
+GenAI
 IR
 IRs
 Interdisciplinarity
@@ -32,9 +35,12 @@ SAC
 SACs
 Scholte
 Sneha
+Sy
 TBD
 TPC
+Tuyen
 Typst
+Weiyi
 Yee
 acknowledgments
 al
@@ -47,6 +53,8 @@ aspell
 brew
 ccneuro
 cdot
+chatbot
+chatbots
 config
 de
 deanonymization
@@ -83,6 +91,7 @@ programme
 pseudonymized
 quickstart
 reproducibility
+rigour
 signup
 softmax
 subfield

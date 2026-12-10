@@ -1,0 +1,8 @@
+##### Generative AI policy violations
+
+During the first week of the review period, you may flag submissions suspected of
+violating authorship policies, including irresponsible use of generative AI (e.g., large
+portions of AI-generated text, figures, or code, or fabricated citations). Flagged
+submissions are checked for compliance and may be desk-rejected. If a flagged submission
+is not desk-rejected, please continue with your review as normal.
+See the [Generative AI Policy](../Generative%20AI%20policy.md#1-initial-flagging-period).
