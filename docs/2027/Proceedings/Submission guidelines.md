@@ -137,6 +137,18 @@ text (*i.e.*, it can be single-column).
 
 No.
 
+### Can I make multiple Proceedings submissions?
+
+CCN 2027 maintains the historical policy that a given presenter can present only a
+single contribution at CCN.
+As such, you can make only one submission as the "Presenter" (the presenting author as
+identified on OpenReview) to the Proceedings track.
+You can participate in any number of submissions for which you are an author but not the
+Presenter.
+You may also submit one Extended Abstract as the Presenter; see the
+[Presenter policy](#presenter-policy) above for details on what happens if both
+contributions are accepted.
+
 ### Can I submit my manuscript to another venue or submit a previously published manuscript?
 
 The Proceedings track does not allow the submission of manuscripts that have been
