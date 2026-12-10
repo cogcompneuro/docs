@@ -42,4 +42,8 @@ The TPC coordinates reviewers, area chairs, and senior area chairs, and makes fi
 decisions on submissions.
 Contact them at [tpc@ccneuro.org](mailto:tpc@ccneuro.org).
 
+For CCN 2027, this role is split between the **Proceedings Committee**
+([proceedings@ccneuro.org](mailto:proceedings@ccneuro.org)) and the **Extended Abstracts
+Committee** ([extended-abstracts@ccneuro.org](mailto:extended-abstracts@ccneuro.org)).
+
 {% include "2027/contact-info.md" %}

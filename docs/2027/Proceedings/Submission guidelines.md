@@ -1,5 +1,6 @@
 # Submission guidelines
 
+{% set committee = "Proceedings Committee" %}
 {% include "2027/glossary-definitions.md" %}
 
 ![CCN 2027 Submissions Flowchart](../../2025/assets/ccn25_submissions.png)

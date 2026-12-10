@@ -1,5 +1,6 @@
 # Reviewer Guidelines
 
+{% set committee = "Proceedings Committee" %}
 {% include "2027/glossary-definitions.md" %}
 
 Thank you once again for agreeing to review for CCN Proceedings.
@@ -84,9 +85,9 @@ their evaluations.
 #### Things to flag
 
 If you note any of the following in your submissions, please escalate them to your AC or
-[the TPC](#contact-info) by posting a comment on the OpenReview forum for the submission
-with the readers set to your **Area Chair** and **the TPC** (see
-[Setting comment visibility](#setting-comment-visibility)).
+[the Proceedings Committee](#contact-info) by posting a comment on the OpenReview forum
+for the submission with the readers set to your **Area Chair** and **the Proceedings
+Committee** (see [Setting comment visibility](#setting-comment-visibility)).
 
 {% include "2027/reviewers/things-to-flag.md" %}
 
@@ -115,7 +116,8 @@ The authors can then follow up with one last "Author Reply."
 
 Please note that all discussion notes for a submission are visible to its Senior Area
 Chairs, Area Chairs, Reviewers, and Authors.
-The TPC ("Program Chairs" on OpenReview) can view everything on the OpenReview console.
+The Proceedings Committee ("Program Chairs" on OpenReview) can view everything on the
+OpenReview console.
 
 The discussion period closes on **{{ proceedings_discussion_due_2027 }}**, Anywhere on
 Earth. No new replies from either Reviewers or Authors can be submitted after this time.
@@ -127,7 +129,7 @@ Earth. No new replies from either Reviewers or Authors can be submitted after th
 {% include "2027/policies/availability.md" %}
 
 If you are unable to meet these expectations, please let your AC or
-[the TPC](#contact-info) know as soon as possible.
+[the Proceedings Committee](#contact-info) know as soon as possible.
 
 ### Kindness
 

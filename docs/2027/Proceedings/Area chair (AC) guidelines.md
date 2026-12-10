@@ -1,5 +1,6 @@
 # Area Chair Guidelines
 
+{% set committee = "Proceedings Committee" %}
 {% include "2027/glossary-definitions.md" %}
 
 Thank you for serving as an Area Chair (AC) for the second CCN Proceedings track!
@@ -50,9 +51,9 @@ guidance from your senior area chair (SAC).
 We have done our best to match ACs with the most appropriate submissions.
 However, if you find that a manuscript assigned to you is too far outside of your **area
 of expertise**, or if you recognize a potential **conflict of interest**, please let
-your SAC or the TPC know straight away so that we can re-assign the manuscript by
-posting a comment on the OpenReview forum for the submission with the readers set to
-your **Senior Area Chair** and **the TPC** (see
+your SAC or the Proceedings Committee know straight away so that we can re-assign the
+manuscript by posting a comment on the OpenReview forum for the submission with the
+readers set to your **Senior Area Chair** and **the Proceedings Committee** (see
 [Setting comment visibility](#setting-comment-visibility)).
 
 {% include "2027/openreview/email-profile-reminder.md" %}
@@ -114,22 +115,25 @@ complete any tardy reviews so that each paper has at least 3 high-quality review
 the start of the author response period.
 
 Reciprocal Reviewers who do not complete their reviews by the reviews due date
-({{ proceedings_reviews_due_2027 }}) will receive a warning from the TPC and be given
-the emergency review period to complete their review.
-If they still do not complete their review, the TPC will desk-reject their paper at the
-end of the emergency review period.
+({{ proceedings_reviews_due_2027 }}) will receive a warning from the Proceedings
+Committee and be given the emergency review period to complete their review.
+If they still do not complete their review, the Proceedings Committee will desk-reject
+their paper at the end of the emergency review period.
 
-At the same time, the TPC will step in to assign an emergency reviewer to each paper
-that does not have at least 3 high-quality reviews by the reviews due date.
-As such, we ask that you as AC create a dialogue between yourself and the reviewers to
-aid the TPC in allocating emergency reviewers (*e.g.*, if a reviewer will definitely
-submit a high-quality review during the emergency period, please let the TPC know to
-hold off on assigning an emergency reviewer).
+At the same time, the Proceedings Committee will step in to assign an emergency reviewer
+to each paper that does not have at least 3 high-quality reviews by the reviews due
+date.
+As such, we ask that you as AC create a dialogue between yourself and the reviewers
+to aid the Proceedings Committee in allocating emergency reviewers (*e.g.*, if a
+reviewer will definitely submit a high-quality review during the emergency period,
+please let the Proceedings Committee know to hold off on assigning an emergency
+reviewer).
 
-The TPC is collecting a roster of emergency reviewers.
+The Proceedings Committee is collecting a roster of emergency reviewers.
 If you have an ideal emergency reviewer in mind who can step in during this period and
-complete a review within 48 hours, please reach out to [the TPC](#contact-info) with
-their information, and we will assign them.
+complete a review within 48 hours, please reach out to
+[the Proceedings Committee](#contact-info) with their information, and we will assign
+them.
 
 ### Discussion
 
@@ -210,15 +214,15 @@ We ask you to provide the following in the meta review form on OpenReview:
 
 #### Example meta-reviews
 
-TPC has crafted two generic examples below to demonstrate the content and level of
-detail expected in a meta-review.
+Proceedings Committee has crafted two generic examples below to demonstrate the content
+and level of detail expected in a meta-review.
 However, we encourage you to be **more specific** about the details of the claims and
 evidence presented in the submission, as the below are deliberately vague (*i.e.,*
 referring to "points", "ideas", "evidence", rather than, for example, "… the absence of
 statistical tests for the main effect of stimulus complexity on reaction time, that
 weakens the central claim of the submission"). The latter is much preferred, both to
-make the meta-review more verifiable by your SAC and the TPC, and more actionable for
-the authors for the next revision.
+make the meta-review more verifiable by your SAC and the Proceedings Committee, and more
+actionable for the authors for the next revision.
 
 {% include "2027/meta-review-examples.md" %}
 
@@ -239,8 +243,8 @@ constraints by posting an **Official Comment**.
 
 {% include "2027/policies/conflict-of-interest.md" %}
 
-If you recognize a potential conflict of interest, please let your SAC or the TPC know
-straight away (see [Adjustment](#adjustment)).
+If you recognize a potential conflict of interest, please let your SAC or the
+Proceedings Committee know straight away (see [Adjustment](#adjustment)).
 
 {% include "2027/reviewers/common-policies.md" %}
 
@@ -254,5 +258,5 @@ straight away (see [Adjustment](#adjustment)).
 
 If you have specific questions related to the handling of a particular paper, please
 leave a comment on the OpenReview forum for that paper with the readers set to the
-**Senior Area Chair** and **the TPC** (listed as "Program Chairs" on the OpenReview
-platform).
+**Senior Area Chair** and **the Proceedings Committee** (listed as "Program Chairs" on
+the OpenReview platform).
