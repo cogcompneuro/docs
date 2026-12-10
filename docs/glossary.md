@@ -40,7 +40,7 @@ Unlike Proceedings papers, EAs do not receive a DOI.
 The committee that oversees the review process for the Extended Abstracts track,
 starting with CCN 2027. It coordinates reviewers and makes final decisions on Extended
 Abstract submissions.
-Contact them at [extended-abstracts@ccneuro.org](mailto:extended-abstracts@ccneuro.org).
+Contact them at [extended_abstracts@ccneuro.org](mailto:extended_abstracts@ccneuro.org).
 
 ## Proceedings Committee
 
