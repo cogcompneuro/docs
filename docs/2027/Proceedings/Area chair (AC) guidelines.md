@@ -74,16 +74,16 @@ AI-generated text, figures, or code, or fabricated citations).
 When a reviewer flags a submission in your batch, discuss it with your SAC. Flagged
 submissions are checked for compliance with CCN's policies and may be desk-rejected;
 final rejections on the grounds of AI misuse are decided by the
-[CCN editorial board](../Generative%20AI%20policy.md#ccn-editorial-board). Automated
-AI-detection scores are only indicators, never conclusive evidence. If a flagged
-submission is not desk-rejected, its reviewers continue with the review process as
-normal.
+[CCN editorial board](../Generative%20AI%20policy.md#ccn-editorial-board).
+Automated AI-detection scores are only indicators, never conclusive evidence.
+If a flagged submission is not desk-rejected, its reviewers continue with the review
+process as normal.
 
 Throughout the review period, you are also responsible for checking that **reviews**
 comply with the
-[AI use in reviewing policy](../Generative%20AI%20policy.md#2-ai-use-in-reviewing). If
-you believe a review violates it, flag it with a brief written justification referring
-to the review itself.
+[AI use in reviewing policy](../Generative%20AI%20policy.md#2-ai-use-in-reviewing).
+If you believe a review violates it, flag it with a brief written justification
+referring to the review itself.
 
 ### Review
 
