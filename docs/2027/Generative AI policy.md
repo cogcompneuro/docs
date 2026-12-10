@@ -1,7 +1,8 @@
 # Generative AI Policy
 
 This policy applies to both the **Proceedings** and **Extended Abstracts** tracks of CCN
-2027\.
+2027, as well as the submissions to the Programme Committee (e.g., Generative
+Adversarial Collaborations, Keynote & Tutorials).
 
 ## Policy for Authors
 
@@ -18,10 +19,9 @@ The following policies apply to all submissions.
 GenAI tools may be used to support the research process, including identifying and
 summarizing relevant literature, providing critical feedback on arguments, assisting
 with programming and data analysis, and proofreading or editing manuscripts for clarity,
-grammar, and style.
-GenAI tools must not replace independent scientific thinking; authors
-must apply their own scientific judgment to all ideas, interpretations, and conclusions
-in their submissions.
+grammar, and style. **GenAI tools must not replace independent scientific thinking;
+authors must apply their own scientific judgment to all ideas, interpretations, and
+conclusions in their submissions.**
 
 AI tools cannot be listed as authors, and authors are responsible for all aspects of
 submitted work. AI tools may be used throughout to aid in the research, so long as the
@@ -77,7 +77,7 @@ with the SAC. In the case of Extended Abstracts, these concerns will be communic
 the Extended Abstracts committee.
 Final rejections on the grounds of AI misuse will be decided by the CCN editorial board.
 
-Authors need to **accept this policy**, including that final judgments are made by CCN
+**Authors need to accept this policy**, including that final judgments are made by CCN
 representatives, explicitly when they submit a paper, extended abstract, GAC, or
 Community Event.
 
@@ -110,21 +110,20 @@ judgment. Our objective for this policy is to ensure that AI does not replace cr
 thinking in evaluating scientific submissions, to ensure the confidentiality of
 associated materials, and to prevent violations of author consent.
 
-Reviewers are expected to read and evaluate the submission.
+**Reviewers are expected to read and evaluate the submission.
 AI tools should not be used to generate reviews or to delegate the scientific evaluation
-of a submission.
-For example, AI should not be asked to identify a manuscript's strengths
-and weaknesses, formulate the critiques, assign ratings, and draft substantive portions
-of the review.
+of a submission.** For example, AI should not be asked to identify a manuscript's
+strengths and weaknesses, formulate the critiques, assign ratings, and draft substantive
+portions of the review.
 
 Reviewers may use generative AI tools for limited assistance, including checking the
 wording, grammar, and clarity of their own written reviews, or as a research aid for
 understanding the paper and locating and verifying publicly available references and
 finding relevant information.
-Reviewers remain fully responsible for the accuracy, quality, and content of their
-reviews, including the correctness of any references identified with AI assistance.
+**Reviewers remain fully responsible for the accuracy, quality, and content of their
+reviews, including the correctness of any references identified with AI assistance.**
 
-Reviewers are also responsible for upholding **confidentiality**. Submitting any
+**Reviewers are also responsible for upholding confidentiality**. Submitting any
 confidential submission to an AI tool breaches confidentiality, unless that tool's terms
 guarantee that no content will be stored, used for training, or shared in any other way.
 This includes uploading a full submission, any part of it, or review text that reveals
@@ -132,7 +131,7 @@ the paper's content.
 For example, using a model that runs entirely on the reviewer's hardware is permissible,
 whereas uploading to a publicly hosted AI service (such as a consumer chatbot) is not.
 
-Reviewers must **disclose** any use of generative AI in preparing their reviews.
+**Reviewers must disclose any use of generative AI in preparing their reviews.**
 
 ### 3. Screening of reviews for policy violations
 
@@ -153,8 +152,8 @@ Abstracts), who decides together with the CCN editorial board whether a violatio
 occurred, considering the content and the quality of the review.
 The reviewer is informed of the grounds for the decision.
 
-In case the committee chair, together with the CCN editorial board, decides that a
-reviewer has violated the Generative AI policy for Reviewers, it may result in one or
+In case the committee chair, together with the CCN editorial board, **decides that a
+reviewer has violated the Generative AI policy for Reviewers**, it may result in one or
 more of the following consequences:
 
 - Request to redo the review within a 48h time window
