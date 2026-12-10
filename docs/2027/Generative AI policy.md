@@ -4,7 +4,7 @@ This policy applies to both the **Proceedings** and **Extended Abstracts** track
 2027, as well as the submissions to the Programme Committee (e.g., Generative
 Adversarial Collaborations, Keynote & Tutorials).
 
-{% include "2027/policies/ai-policy-key-points.md" %}
+{% include "2027/policies/AI-policy-key-points.md" %}
 
 ## Policy for Authors
 
