@@ -12,8 +12,8 @@ These papers undergo rigorous peer review with author response and discussion pe
 
 An oral presentation at the conference.
 A subset of accepted submissions (from both the Proceedings and Extended Abstracts
-tracks) are selected for Contributed Talks based on reviewer assessments and TPC
-decisions.
+tracks) are selected for Contributed Talks based on reviewer assessments and Programme
+Committee decisions.
 
 ## Desk Rejection
 
@@ -35,15 +35,27 @@ that undergo light peer review.
 Accepted EAs are presented as posters and may be selected for Contributed Talks.
 Unlike Proceedings papers, EAs do not receive a DOI.
 
+## Extended Abstracts Committee
+
+The committee that oversees the review process for the Extended Abstracts track,
+starting with CCN 2027. It coordinates reviewers and makes final decisions on Extended
+Abstract submissions.
+Contact them at [extended-abstracts@ccneuro.org](mailto:extended-abstracts@ccneuro.org).
+
+## Proceedings Committee
+
+The committee that oversees the review process for the Proceedings track, starting with
+CCN 2027. It coordinates reviewers, area chairs, and senior area chairs, and makes final
+decisions on Proceedings submissions.
+Contact them at [proceedings@ccneuro.org](mailto:proceedings@ccneuro.org).
+
 ## TPC (Technical Programme Committee)
 
-The organizing committee that oversees the CCN review process.
-The TPC coordinates reviewers, area chairs, and senior area chairs, and makes final
-decisions on submissions.
-Contact them at [tpc@ccneuro.org](mailto:tpc@ccneuro.org).
-
-For CCN 2027, this role is split between the **Proceedings Committee**
-([proceedings@ccneuro.org](mailto:proceedings@ccneuro.org)) and the **Extended Abstracts
-Committee** ([extended-abstracts@ccneuro.org](mailto:extended-abstracts@ccneuro.org)).
+The organizing committee that oversaw the CCN review process for both tracks up to and
+including CCN 2026. The TPC coordinated reviewers, area chairs, and senior area chairs,
+and made final decisions on submissions.
+Starting with CCN 2027, the TPC has been split into two committees: the
+[Proceedings Committee](#proceedings-committee) and the
+[Extended Abstracts Committee](#extended-abstracts-committee).
 
 {% include "2027/contact-info.md" %}
