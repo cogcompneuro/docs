@@ -1,6 +1,6 @@
 # Contributed talk selection process
 
-*Authored by the [CCN 2027 Programme Committee](#contact-info).*
+*Authored by the [CCN 2026 Programme Committee](#contact-info), this will be updated by the CCN 2027 Programme Committee soon.*
 
 ## Summary
 
