@@ -26,9 +26,7 @@ authors must apply their own scientific judgment to all ideas, interpretations, 
 conclusions in their submissions.**
 
 AI tools cannot be listed as authors, and authors are responsible for all aspects of
-submitted work. AI tools may be used throughout to aid in the research, so long as the
-paper's authors take responsibility for the submitted work and can explain, defend, and
-reproduce all aspects of it on their own.
+submitted work and must be able to explain, defend, and reproduce all aspects of it on their own.
 In other words: responsible use of AI tools is permitted, so long as the final result
 meets our community's standards of scientific integrity and is essentially
 indistinguishable from high-quality human-generated work.
