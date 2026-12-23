@@ -69,17 +69,17 @@ submission that nominated them may be desk-rejected and may not be considered fo
 Contributed Talk when converted to the Extended Abstracts track.
 {% include "2027/reviewers/exemption.md" %}
 
-#### Nominating someone who is not an author
+!!! warning "Exception: no author on your submission has a PhD"
 
-If at least one author on your submission has received a PhD, your Reciprocal Reviewer must
-be an author. If no author has a PhD, you must nominate someone who is not an author, under
-these conditions:
+    Your Reciprocal Reviewer must be an author with a PhD. Only if **no author** on your
+    submission has a PhD, you must nominate someone who is not an author. In that case:
 
-- They must have received a PhD.
-- You must get their agreement before nominating them.
-- They cannot be a CCN 2027 Area Chair or Senior Area Chair.
-- They must confirm through OpenReview by **{{ proceedings_confirmation_deadline_2027 }}**,
-  anywhere on Earth, or your submission will be desk-rejected.
+    - They must have received a PhD.
+    - You must get their agreement **before** nominating them.
+    - They cannot be a CCN 2027 Area Chair or Senior Area Chair.
+    - They must confirm through OpenReview by
+      **{{ proceedings_confirmation_deadline_2027 }}**, anywhere on Earth, or your
+      submission will be desk-rejected.
 
 You cannot change your Reciprocal Reviewer after {{ proceedings_abstract_deadline_2027 }},
 even if they decline.
