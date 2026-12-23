@@ -74,6 +74,11 @@ submit all assigned reviews by the author response stage, the relevant submissio
 be desk-rejected from the Proceedings track and may not be considered for Contributed
 Talk when converted to the Extended Abstracts track.
 
+If you were nominated by a submission on which you are not an author, you must also
+confirm through OpenReview by **{{ proceedings_confirmation_deadline_2027 }}**, anywhere on
+Earth, or that submission will be desk-rejected. If you are serving as a CCN 2027 Area
+Chair or Senior Area Chair, you cannot take on this role.
+
 #### Review content
 
 Reviewers are asked to evaluate submissions according to their **interest**,

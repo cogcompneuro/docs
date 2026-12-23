@@ -10,8 +10,10 @@
 Submissions to the Proceedings track consist of an 8-page PDF plus associated metadata
 submitted via the OpenReview platform.
 
-Each submission requires at least one author to register as a Reciprocal Reviewer.
-You are an eligible Reciprocal Reviewer if you have received a PhD. The manuscript will
+Each submission must nominate a Reciprocal Reviewer who has received a PhD. This is
+usually an author, but it can be someone else; see the
+[Reciprocal reviewer policy](#reciprocal-reviewer-policy). The first author, senior
+author, and Presenter must also each have an [ORCID iD](#orcid-ids). The manuscript will
 not be considered for a Contributed Talk if the Reciprocal Reviewer fails to fulfill
 their reviewing responsibilities with due diligence, and the CCN-P paper is desk
 rejected. Reviewers will be asked during review how certain they are of their judgment,
@@ -58,12 +60,36 @@ Your initial submission must use the anonymized variant of your chosen template.
 
 ### Reciprocal reviewer policy
 
-{% include "2027/reviewers/pool-size.md" %}
+The Reciprocal Reviewer from each submission will be added to the pool of eligible
+reviewers (so that there are at least as many eligible reviewers as submissions). Any
+reviewer will review at most 4-5 papers.
 
-Authors in this category who fail to finish reviews by the author response stage may
-have their paper submissions desk-rejected and may not be considered for Contributed
-Talk when converted to the Extended Abstracts track.
+If a Reciprocal Reviewer fails to finish their reviews by the author response stage, the
+submission that nominated them may be desk-rejected and may not be considered for
+Contributed Talk when converted to the Extended Abstracts track.
 {% include "2027/reviewers/exemption.md" %}
+
+#### Nominating someone who is not an author
+
+Your Reciprocal Reviewer may be someone who is not an author on your submission, under
+these conditions:
+
+- You must get their agreement before nominating them.
+- They cannot be a CCN 2027 Area Chair or Senior Area Chair.
+- They must confirm through OpenReview by **{{ proceedings_confirmation_deadline_2027 }}**,
+  anywhere on Earth, or your submission will be desk-rejected.
+
+You cannot change your Reciprocal Reviewer after {{ proceedings_abstract_deadline_2027 }},
+even if they decline.
+
+### ORCID iDs
+
+The first author, senior author, and Presenter must each have an
+[ORCID iD](https://orcid.org/) in their OpenReview profile by the full submission deadline
+({{ proceedings_submission_deadline_2027 }}). We recommend adding them when you register
+your abstract. If any are missing at the deadline, you have until
+**{{ proceedings_confirmation_deadline_2027 }}**, anywhere on Earth, to add them. After
+that, your submission will be desk-rejected. Registering for an ORCID iD is free.
 
 ### Use of large language models
 
