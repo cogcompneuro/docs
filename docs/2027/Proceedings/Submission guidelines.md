@@ -10,8 +10,8 @@
 Submissions to the Proceedings track consist of an 8-page PDF plus associated metadata
 submitted via the OpenReview platform.
 
-Each submission must nominate a Reciprocal Reviewer who has received a PhD. This is
-usually an author, but it can be someone else; see the
+Each submission must nominate a Reciprocal Reviewer who has received a PhD. This must be
+an author, unless no author on the submission has a PhD; see the
 [Reciprocal reviewer policy](#reciprocal-reviewer-policy). The first author, senior
 author, and Presenter must also each have an [ORCID iD](#orcid-ids). The manuscript will
 not be considered for a Contributed Talk if the Reciprocal Reviewer fails to fulfill
@@ -71,9 +71,11 @@ Contributed Talk when converted to the Extended Abstracts track.
 
 #### Nominating someone who is not an author
 
-Your Reciprocal Reviewer may be someone who is not an author on your submission, under
+If at least one author on your submission has received a PhD, your Reciprocal Reviewer must
+be an author. If no author has a PhD, you must nominate someone who is not an author, under
 these conditions:
 
+- They must have received a PhD.
 - You must get their agreement before nominating them.
 - They cannot be a CCN 2027 Area Chair or Senior Area Chair.
 - They must confirm through OpenReview by **{{ proceedings_confirmation_deadline_2027 }}**,
