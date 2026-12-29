@@ -22,13 +22,13 @@ and their level of expertise in the particular subfield of this paper.
 Papers undergo rigorous peer review and will have a rebuttal period during which authors
 and reviewers discuss, overseen by area chairs and senior area chairs.
 Acceptance rate targets approximately 25-30% (established by the CCN Editorial Board prior
-to the submission deadline), and are informed by reviewer ratings.
+to the submission deadline), and is informed by reviewer ratings.
 
 - **Accepted Proceedings papers** receive a publication in CCN Proceedings (CCN-P) with
   DOI assignment, are presented as posters, may be selected for a Contributed Talk, and
   have reviews that will be made public on OpenReview.
 - **Rejected Proceedings papers** will be converted to a regular poster, if within scope
-  and if the authors submit a 2-page camera ready abstract. The original Proceedings submission
+  and if the authors submit a 2-page camera-ready abstract. The original Proceedings submission
   and the reviews will not be made publicly visible.
 
 !!! note "Conditional acceptance"
