@@ -67,7 +67,10 @@ reviewer will review at most 4-5 papers.
 If a Reciprocal Reviewer fails to finish their reviews by the author response stage, the
 submission that nominated them may be desk-rejected and may not be considered for
 Contributed Talk when converted to the Extended Abstracts track.
-{% include "2027/reviewers/exemption.md" %}
+
+Authors are exempt from reviewing Proceedings submissions if they are serving as an AC,
+an SAC, or a CCN 2027 Organizing Committee member. They may still be asked to help
+review Extended Abstracts.
 
 !!! warning "Exception: no author on your submission has a PhD"
 
