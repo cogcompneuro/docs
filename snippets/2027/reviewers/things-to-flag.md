@@ -1,5 +1,7 @@
 {% include "2027/reviewers/flag-AI-policy.md" %}
 
+{% include "2027/reviewers/AI-flagging-rubric.md" %}
+
 {% include "2027/reviewers/flag-anonymity-breach.md" %}
 
 {% include "2027/reviewers/flag-ethical-concerns.md" %}
