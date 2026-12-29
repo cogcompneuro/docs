@@ -1,6 +1,7 @@
 # Camera-ready guidelines
 
 {% set committee = "Extended Abstracts Committee" %}
+{% set camera_ready_deadline = camera_ready_deadline_2027 %}
 {% include "2027/glossary-definitions.md" %}
 
 We look forward to seeing your work presented in Edinburgh!
@@ -83,7 +84,7 @@ Abstract from CCN 2027 and resubmit to CCN 2028.
 
 {% include "2027/camera-ready/howto-submit.md" %}
 
-Camera-ready copies are due by {{ camera_ready_deadline_2027 }}, 11:59 PM Anywhere on
+Camera-ready copies are due by {{ camera_ready_deadline }}, 11:59 PM Anywhere on
 Earth (AoE). The camera-ready copy is the final version of your Extended Abstract, and
 must adhere to the requirements described above.
 If you need to make a revision past this deadline, you will need to withdraw your

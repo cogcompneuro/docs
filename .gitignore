@@ -9,3 +9,6 @@ __pycache__/
 
 # Spelling
 wordlist.dic
+
+# macOS Finder metadata
+.DS_Store

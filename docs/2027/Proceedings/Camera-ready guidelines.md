@@ -1,6 +1,7 @@
 # Camera-ready guidelines
 
 {% set committee = "Proceedings Committee" %}
+{% set camera_ready_deadline = proceedings_camera_ready_deadline_2027 %}
 {% include "2027/glossary-definitions.md" %}
 
 Congratulations on the acceptance of your paper in the Proceedings of CCN 2027! This
@@ -81,7 +82,7 @@ and supplement.
 
 {% include "2027/camera-ready/howto-submit.md" %}
 
-Camera-ready copies are due by {{ camera_ready_deadline_2027 }}, 11:59 PM Anywhere on
+Camera-ready copies are due by {{ camera_ready_deadline }}, 11:59 PM Anywhere on
 Earth (AoE). The camera-ready copy is the final version of your Proceedings paper, and
 must adhere to the requirements described above.
 If you need to make a revision past this deadline, you will need to withdraw your

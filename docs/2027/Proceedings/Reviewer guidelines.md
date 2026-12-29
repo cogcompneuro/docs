@@ -44,6 +44,7 @@ with authors, other reviewers, and area chairs will take place via OpenReview.
 | <span class="deadline">Enrollment</span> | <span class="deadline">Reciprocal reviewers enroll in reviewer pool.</span> | <span class="deadline">{{ proceedings_enrollment_period_2027 }}</span> |
 | Assignment |  | {{ proceedings_assignment_period_2027 }} |
 | Adjustment |  | {{ proceedings_adjustment_period_2027 }} |
+| [Initial Flagging](#things-to-flag) | Reviewers may flag submissions suspected of violating authorship policies. | {{ proceedings_initial_flagging_period_2027 }} |
 | <span class="deadline">[Review](#review)</span> | <span class="deadline">Reviewers submit reviews for assigned papers.</span> | <span class="deadline">{{ proceedings_review_period_2027 }}</span> |
 | Response |  | {{ proceedings_author_response_period_2027 }} |
 | <span class="deadline">[Discussion](#discussion)</span> | <span class="deadline">Reviewers engage with authors and update reviews.</span> | <span class="deadline">{{ proceedings_discussion_period_2027 }}</span> |

@@ -3,7 +3,7 @@
 {% set committee = "Proceedings Committee" %}
 {% include "2027/glossary-definitions.md" %}
 
-![CCN 2027 Submissions Flowchart](../../2025/assets/ccn25_submissions.png)
+![CCN 2027 Submissions Flowchart](../../assets/images/ccn2027-submission.png)
 
 ## Submission process
 
@@ -96,6 +96,15 @@ that, your submission will be desk-rejected. Registering for an ORCID iD is free
 ### Use of large language models
 
 {% include "2027/policies/llm-usage.md" %}
+
+### Initial flagging period
+
+The first week of the review period ({{ proceedings_initial_flagging_period_2027 }})
+is an initial flagging period. During this week, reviewers have the option to flag
+submissions suspected of violating authorship policies, including irresponsible use of
+Generative AI. Flagged submissions are checked for compliance with CCN's policies and
+may be desk-rejected. See the
+[Generative AI Policy](../Generative%20AI%20policy.md#1-initial-flagging-period).
 
 ### No changes to authorship
 
