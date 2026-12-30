@@ -91,12 +91,16 @@ even if they decline.
 
 ### ORCID iDs
 
-The first author, senior author, and Presenter must each have an
-[ORCID iD](https://orcid.org/) in their OpenReview profile by the full submission deadline
-({{ proceedings_submission_deadline_2027 }}). We recommend adding them when you register
-your abstract. If any are missing at the deadline, you have until
-**{{ proceedings_confirmation_deadline_2027 }}**, anywhere on Earth, to add them. After
-that, your submission will be desk-rejected. Registering for an ORCID iD is free.
+!!! note "New for 2027: ORCID iDs are due at submission"
+
+    The first author, senior author, and Presenter must include their ORCID iDs with the
+    full submission (due **{{ proceedings_submission_deadline_2027 }}**, anywhere on
+    Earth). Submissions missing a required ORCID iD will not be eligible for a
+    Contributed Talk.
+
+Each [ORCID iD](https://orcid.org/) is added in that person's OpenReview profile. We
+recommend adding them when you register your abstract. Registering for an ORCID iD is
+free.
 
 ### Use of large language models
 
