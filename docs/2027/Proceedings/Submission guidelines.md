@@ -21,17 +21,22 @@ and their level of expertise in the particular subfield of this paper.
 
 Papers undergo rigorous peer review and will have a rebuttal period during which authors
 and reviewers discuss, overseen by area chairs and senior area chairs.
-Acceptance rate targets approximately 25%, informed by reviewer ratings.
+Acceptance rate targets approximately 25-30% (established by the CCN Editorial Board prior
+to the submission deadline), and is informed by reviewer ratings.
 
-Accepted Proceedings papers receive a publication in CCN Proceedings (CCN-P) with DOI
-assignment, are presented as posters, may be selected for a Contributed Talk, and have
-reviews that will be made public on OpenReview.
-Rejected Proceedings papers will be converted to a regular poster, if within scope and
-if the authors submit a 2-page abstract.
-These papers may also be selected for Contributed Talks, for which the reviews of the
-Proceedings process will be used.
-For rejected Proceedings papers, the original Proceedings submission and the reviews
-will not be made publicly visible.
+- **Accepted Proceedings papers** receive a publication in CCN Proceedings (CCN-P) with
+  DOI assignment, are presented as posters, may be selected for a Contributed Talk, and
+  have reviews that will be made public on OpenReview.
+- **Rejected Proceedings papers** will be converted to a regular poster, if within scope
+  and if the authors submit a 2-page camera-ready abstract. The original Proceedings submission
+  and the reviews will not be made publicly visible.
+
+!!! note "Conditional acceptance"
+
+    All submissions sent out for review are conditionally accepted as posters. This
+    acceptance is subject to the Presenter registering for CCN 2027 (including payment of
+    the registration fee) and the work being presented in person at the conference (see
+    the [Presenter policy](#presenter-policy)).
 
 ### Formatting requirements
 
@@ -89,12 +94,16 @@ even if they decline.
 
 ### ORCID iDs
 
-The first author, senior author, and Presenter must each have an
-[ORCID iD](https://orcid.org/) in their OpenReview profile by the full submission deadline
-({{ proceedings_submission_deadline_2027 }}). We recommend adding them when you register
-your abstract. If any are missing at the deadline, you have until
-**{{ proceedings_confirmation_deadline_2027 }}**, anywhere on Earth, to add them. After
-that, your submission will be desk-rejected. Registering for an ORCID iD is free.
+!!! note "New for 2027: ORCID iDs are due at submission"
+
+    The first author, senior author, and Presenter must include their ORCID iDs with the
+    full submission (due **{{ proceedings_submission_deadline_2027 }}**, anywhere on
+    Earth). Submissions missing a required ORCID iD will not be eligible for a
+    Contributed Talk.
+
+Each [ORCID iD](https://orcid.org/) is added in that person's OpenReview profile. We
+recommend adding them when you register your abstract. Registering for an ORCID iD is
+free.
 
 ### Use of large language models
 
